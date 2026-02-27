@@ -1,20 +1,42 @@
-<<<<<<< HEAD
-# SiteMarcenaria
-=======
-# React + Vite
+#  Marcenaria Marqui - Móveis Planejados de Alto Padrão
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este projeto é uma **Landing Page profissional** desenvolvida para a Marcenaria Marqui. O objetivo principal é apresentar o portfólio da empresa, destacar os serviços de móveis sob medida e facilitar o contato direto com clientes potenciais através de uma interface moderna e funcional.
 
-Currently, two official plugins are available:
+O foco do projeto é unir a elegância do design de interiores com uma experiência de usuário (UX) focada em conversão e rapidez.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Tecnologias Utilizadas
 
-## React Compiler
+* **React** 
+* **JavaScript**
+* **HTML5 & CSS3**:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  Funcionalidades
 
-## Expanding the ESLint configuration
+* **Layout Responsivo**:
+* **Navegação Suave**
+* **Integração com WhatsApp**
+* **Galeria de Projetos**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
->>>>>>> 735bff6 (Commit inicial)
+##  Estrutura do Projeto
+
+```text
+marcenaria-marqui/
+ ├─ public/            # Ativos públicos (favicon, etc)
+ ├─ src/
+ │  ├─ assets/         # Imagens, logotipos e fotos dos projetos
+ │  ├─ components/     # Componentes reutilizáveis
+ │  │  ├─ Navbar.jsx
+ │  │  ├─ Hero.jsx
+ │  │  ├─ Sobre.jsx
+ │  │  ├─ Servicos.jsx
+ │  │  ├─ Portfolio.jsx
+ │  │  └─ Contato.jsx
+ │  ├─ layout/         # Arquivos de estilo específicos
+ │  ├─ App.jsx
+ │  ├─ index.js
+ │  └─ global.css      # Estilos globais e reset
+ ├─ package.json
+ └─ README.md
+```
+## Licença
+Este projeto foi desenvolvido com fins profissionais e educacionais. Sinta-se à vontade para entrar em contato para saber mais sobre o desenvolvimento.
