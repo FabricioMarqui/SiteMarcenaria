@@ -1,0 +1,34 @@
+.contato {
+  padding: 100px 20px;
+  text-align: center;
+  background: #faf7f2;
+}
+
+.contato h2 {
+  margin-bottom: 40px;
+  font-size: 32px;
+}
+
+.contato-info {
+  margin-bottom: 40px;
+}
+
+.contato-info p {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.contato a {
+  display: inline-block;
+  background: #c89b3c;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contato a:hover {
+  background: #b4872f;
+}

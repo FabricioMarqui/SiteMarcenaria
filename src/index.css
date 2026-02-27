@@ -1,0 +1,24 @@
+:root {
+  font-family: 'Poppins', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  /* Remova o background-color: #242424 daqui */
+}
+
+/* Isso impede que o site "vaze" para os lados no celular */
+html, body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden; /* O SEGREDO ESTÁ AQUI */
+  background-color: white; 
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+* {
+  box-sizing: border-box;
+}
