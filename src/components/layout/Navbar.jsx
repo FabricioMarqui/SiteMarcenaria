@@ -1,11 +1,11 @@
 import '../layout/Navbar.css'
-
+import logo from "../../assets/logo.jpg"
 function Navbar() {
   return (
     <nav className="navbar">
       <div className="container nav-content">
        <div className="logo-area">
-    <img src="./src/assets/logo.jpg" alt="Logo Marqui" />
+    <img src= {logo} alt="Logo Marqui" />
     <span>Marcenaria Marqui</span>
   </div>
 
